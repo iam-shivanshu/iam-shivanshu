@@ -1,8 +1,14 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg" />
+  <img src="assets/banner-dark.svg" alt="Shivanshu — AI Automation Developer" width="100%" />
+</picture>
+
 # Hi, I'm Shivanshu 👋
 
 ## AI Automation Developer
 
-I build practical AI automation — AI agents, LLM workflows, and voice interfaces that turn repetitive tasks into reliable, hands-free systems.
+I build practical AI automation — AI agents, WhatsApp automation, and business automation systems that turn repetitive tasks into reliable automated workflows.
 
 [![YouTube](https://img.shields.io/badge/YouTube-@ShivanshuAIAutomation-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@ShivanshuAIAutomation)
 [![GitHub](https://img.shields.io/badge/GitHub-iam--shivanshu-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/iam-shivanshu)
@@ -11,11 +17,11 @@ I build practical AI automation — AI agents, LLM workflows, and voice interfac
 
 ## About Me
 
-- 🤖 **AI Automation Developer** focused on AI agents, LLM workflows, and voice-driven interfaces
-- ⚙️ I design automation with **Python**, local LLMs, and modern web tooling
-- 🎙️ I build voice-first experiences using speech recognition and neural text-to-speech
+- 🤖 **AI Automation Developer** focused on AI agents, WhatsApp automation, and business automation
+- ⚙️ I design automation systems with **Python** and modern web tooling
+- 💬 I build WhatsApp automation that helps businesses handle customer conversations, leads, and follow-ups faster
 - 📺 I share my work on YouTube: [**@ShivanshuAIAutomation**](https://www.youtube.com/@ShivanshuAIAutomation)
-- 🌱 Currently exploring local AI with **Ollama** and agent-based automation workflows
+- 🌱 Currently building agent-based automation workflows for businesses
 
 ---
 
@@ -23,8 +29,9 @@ I build practical AI automation — AI agents, LLM workflows, and voice interfac
 
 | Area | Focus |
 | --- | --- |
-| 🤖 **AI Automation & Agents** | LLM-powered workflows, task automation, local inference with Ollama |
-| 🎙️ **Voice AI Interfaces** | Speech recognition, neural text-to-speech, hands-free assistants |
+| 🤖 **AI Agents** | Agent workflows, task automation, and business process automation |
+| 💬 **WhatsApp Automation** | Customer communication, lead handling, automated follow-ups, and support workflows |
+| 🏢 **Business Automation** | Automating repetitive operations so teams can focus on growth |
 | 🐍 **Python Automation** | Scripting, data workflows, and AI tooling |
 | ☁️ **Cloud & Web** | Firebase, JavaScript, HTML/CSS, and web interfaces for AI tools |
 
@@ -34,7 +41,7 @@ I build practical AI automation — AI agents, LLM workflows, and voice interfac
 
 **Languages:** Python · JavaScript · HTML · CSS
 
-**AI & Automation:** Ollama · Local LLMs · Speech Recognition · Neural TTS
+**AI & Automation:** AI Agents · WhatsApp Automation · Business Automation · Python Automation
 
 **Cloud & Tools:** Firebase · Git · GitHub Actions
 
