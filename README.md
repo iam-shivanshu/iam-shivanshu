@@ -7,7 +7,7 @@
 
 ## Who I am 👋
 
-I'm **Shivanshu**, a full-stack developer from **Gurugram, India**. I build mobile apps, websites, AI agents and automation tools.
+I'm **Shivanshu** (**iam-shivanshu** on GitHub), a full-stack developer from **Gurugram, India**. I build mobile apps, websites, AI agents and automation tools.
 
 ### Technical skills
 
@@ -56,3 +56,5 @@ Office Presence records attendance automatically. When someone arrives or leaves
 </p>
 
 [YouTube · @ShivanshuAIAutomation](https://www.youtube.com/@ShivanshuAIAutomation)
+
+Open source: [AutoXGB contribution #595](https://github.com/esploro-group/autoxgb/pull/595) · [GitHub](https://github.com/iam-shivanshu)
